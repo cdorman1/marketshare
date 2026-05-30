@@ -7,3 +7,29 @@ include/
 *.swp
 *.pyc
 
+# Local config and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python/Django runtime files
+__pycache__/
+*.pyo
+*.pyd
+*.log
+*.pid
+*.sqlite3
+*.db
+db.sqlite3
+
+# Tooling and OS/editor noise
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+.vscode/
+.idea/
